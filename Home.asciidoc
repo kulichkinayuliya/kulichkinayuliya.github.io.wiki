@@ -4,7 +4,7 @@
 ## Лабораторная работа №1
 
 Предложение: Мастер рисует татуировку.
-![](https://github.com/kulichkinayuliya/kulichkinayuliya.github.io/blob/master/lab1/modeldiagram.png)
+![](https://github.com/kulichkinayuliya/kulichkinayuliya.github.io/blob/master/lab1/modeldiagram.png)?paw=true
 
 Полное предложение: Мастер должен нарисовать татуировку в соответствии с заказом, используя машинку и краску.
 
