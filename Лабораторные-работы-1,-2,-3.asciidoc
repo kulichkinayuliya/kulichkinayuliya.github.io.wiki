@@ -5,7 +5,7 @@
 
 Предложение: Мастер рисует татуировку.
 
-![none](https://raw.githubusercontent.com/kulichkinayuliya/kulichkinayuliya.github.io/master/lab1/modeldiagram.png?paw=true)
+![none](https://raw.githubusercontent.com/kulichkinayuliya/kulichkinayuliya.github.io/master/lab1/modeldiagram.png?raw=true)
 
 Полное предложение: Мастер должен нарисовать татуировку в соответствии с заказом, используя машинку и краску.
 
